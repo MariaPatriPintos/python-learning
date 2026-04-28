@@ -1,0 +1,177 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #1f2937;
+}
+
+.app-header,
+.app-footer {
+  text-align: center;
+  padding: 1rem;
+  background: #1d4ed8;
+  color: #fff;
+}
+
+.app-header h1 {
+  margin: 0 0 0.25rem 0;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 1rem;
+  max-width: 1100px;
+  margin: 1rem auto;
+  padding: 0 1rem;
+}
+
+.sidebar,
+.content,
+.quiz-box,
+.exercise-box,
+.nav-box {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.lesson-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lesson-list button {
+  width: 100%;
+  text-align: left;
+  padding: 0.6rem;
+  border: 1px solid #d1d5db;
+  background: #fff;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+}
+
+.lesson-list button.active {
+  border-color: #1d4ed8;
+  background: #eff6ff;
+}
+
+.lesson-list button.done {
+  border-color: #047857;
+  background: #ecfdf5;
+}
+
+.progress-box {
+  margin-top: 1rem;
+}
+
+progress {
+  width: 100%;
+}
+
+pre {
+  background: #111827;
+  color: #e5e7eb;
+  padding: 0.75rem;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+.quiz-box {
+  margin-top: 1rem;
+}
+
+.exercise-box,
+.nav-box {
+  margin-top: 1rem;
+}
+
+.quiz-option {
+  margin-bottom: 0.5rem;
+}
+
+.btn {
+  margin-top: 0.5rem;
+  background: #1d4ed8;
+  color: #fff;
+  border: none;
+  padding: 0.55rem 0.9rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background: #4b5563;
+}
+
+.btn-danger {
+  background: #b91c1c;
+}
+
+.feedback {
+  min-height: 1.2rem;
+}
+
+.feedback.ok {
+  color: #047857;
+}
+
+.feedback.bad {
+  color: #b91c1c;
+}
+
+.exercise-title {
+  margin: 0 0 0.5rem 0;
+}
+
+textarea {
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 0.6rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  resize: vertical;
+  font-family: "Courier New", Courier, monospace;
+}
+
+.exercise-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.hint {
+  color: #6b7280;
+  font-style: italic;
+  min-height: 1.2rem;
+}
+
+.output-box {
+  margin-top: 0.8rem;
+}
+
+#exercise-output {
+  min-height: 52px;
+  margin: 0.3rem 0 0 0;
+  white-space: pre-wrap;
+}
+
+.nav-box {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 850px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}

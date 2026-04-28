@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Python From Scratch</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>Python From Scratch</h1>
+      <p>A tiny learning platform for absolute beginners.</p>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar">
+        <h2>Lessons</h2>
+        <ul id="lesson-list" class="lesson-list"></ul>
+        <div class="progress-box">
+          <p><strong>Progress:</strong> <span id="progress-text">0 / 0</span></p>
+          <progress id="progress-bar" value="0" max="100"></progress>
+        </div>
+      </aside>
+
+      <section class="content">
+        <article id="lesson-content"></article>
+
+        <section class="quiz-box">
+          <h3>Quick Check</h3>
+          <form id="quiz-form"></form>
+          <button id="check-answer-btn" type="button" class="btn">Check Answer</button>
+          <p id="quiz-feedback" class="feedback"></p>
+        </section>
+
+        <section class="exercise-box">
+          <h3>Practical Exercise</h3>
+          <p id="exercise-title" class="exercise-title"></p>
+          <p id="exercise-instructions"></p>
+          <label for="exercise-answer"><strong>Your answer:</strong></label>
+          <textarea id="exercise-answer" rows="5" placeholder="Type your Python code or output here..."></textarea>
+          <div class="exercise-actions">
+            <button id="check-exercise-btn" type="button" class="btn">Check Exercise</button>
+            <button id="show-hint-btn" type="button" class="btn btn-secondary">Show Hint</button>
+            <button id="preview-output-btn" type="button" class="btn btn-secondary">Preview Output</button>
+          </div>
+          <p id="exercise-hint" class="hint"></p>
+          <div class="output-box">
+            <p><strong>What your code would print:</strong></p>
+            <pre id="exercise-output">No output yet. Use print(...) in your answer.</pre>
+          </div>
+          <p id="exercise-feedback" class="feedback"></p>
+        </section>
+
+        <section class="nav-box">
+          <button id="prev-btn" type="button" class="btn btn-secondary">Previous Lesson</button>
+          <button id="next-btn" type="button" class="btn">Next Lesson</button>
+          <button id="reset-btn" type="button" class="btn btn-danger">Reset Progress</button>
+        </section>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p>Tip: Learn one lesson each day and practice in the Python REPL.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
